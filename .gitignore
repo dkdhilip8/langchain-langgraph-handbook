@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets & env
+.env
+.env.*
+*.key
+*.pem
+
+# Tooling / IDE
+.claude/
+.mcp.json
+.vscode/
+.idea/
+.DS_Store
+
+# Data & local stores
+*.sqlite
+*.sqlite3
+*.db
+chroma/
+.chroma/
+faiss_index/
+*.log
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
